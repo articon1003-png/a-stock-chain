@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-11-30 09:29:38",
+  "update_time": "2026-11-30 19:59:26",
   "chains": [
     {
       "id": "ai",
@@ -811,8 +811,8 @@
           "color": "#1abc9c",
           "layer": "components",
           "today_return": 3.87,
-          "cum_5d": 14.63,
-          "cum_20d": 19.46,
+          "cum_5d": 14.65,
+          "cum_20d": 19.49,
           "valid_count": 7,
           "total_market_cap": 5533.75,
           "stocks": [
@@ -1046,8 +1046,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": 9.06,
-          "cum_5d": 14.41,
-          "cum_20d": 0.67,
+          "cum_5d": 15.34,
+          "cum_20d": -1.29,
           "valid_count": 4,
           "total_market_cap": 644.41,
           "stocks": [
@@ -1091,8 +1091,8 @@
           "color": "#e67e22",
           "layer": "upstream",
           "today_return": 8.42,
-          "cum_5d": 7.29,
-          "cum_20d": 9.53,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 2,
           "total_market_cap": 528.21,
           "stocks": [
@@ -1120,8 +1120,8 @@
           "color": "#8e44ad",
           "layer": "downstream",
           "today_return": 5.12,
-          "cum_5d": 11.38,
-          "cum_20d": 7.14,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 3,
           "total_market_cap": 679.49,
           "stocks": [
@@ -1157,8 +1157,8 @@
           "color": "#d35400",
           "layer": "upstream",
           "today_return": 3.66,
-          "cum_5d": 2.23,
-          "cum_20d": -4.93,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 1365.54,
           "stocks": [
@@ -1210,8 +1210,8 @@
           "color": "#c0392b",
           "layer": "upstream",
           "today_return": 3.07,
-          "cum_5d": -0.84,
-          "cum_20d": -8.2,
+          "cum_5d": 2.08,
+          "cum_20d": -7.14,
           "valid_count": 6,
           "total_market_cap": 1060.46,
           "stocks": [
@@ -1271,8 +1271,8 @@
           "color": "#3498db",
           "layer": "midstream",
           "today_return": 1.57,
-          "cum_5d": 9.9,
-          "cum_20d": 5.98,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 1655.3,
           "stocks": [
@@ -1324,8 +1324,8 @@
           "color": "#2980b9",
           "layer": "midstream",
           "today_return": 1.3,
-          "cum_5d": -2.8,
-          "cum_20d": -8.33,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 6,
           "total_market_cap": 11185.67,
           "stocks": [
@@ -1385,8 +1385,8 @@
           "color": "#9b59b6",
           "layer": "downstream",
           "today_return": 0.48,
-          "cum_5d": 2.58,
-          "cum_20d": 3.61,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 1321.26,
           "stocks": [
@@ -1461,7 +1461,7 @@
           "cum_5d": 0,
           "cum_20d": 0,
           "valid_count": 5,
-          "total_market_cap": 2525.64,
+          "total_market_cap": 2525.67,
           "stocks": [
             {
               "code": "300115",
@@ -1500,7 +1500,7 @@
               "name": "领益智造",
               "price": 11.27,
               "change_pct": 6.52,
-              "market_cap": 817.62,
+              "market_cap": 817.65,
               "tier": "精密功能件"
             }
           ]
@@ -1662,8 +1662,8 @@
           "color": "#d35400",
           "layer": "upstream",
           "today_return": 1.97,
-          "cum_5d": 10.28,
-          "cum_20d": 11.23,
+          "cum_5d": 10.29,
+          "cum_20d": 12.7,
           "valid_count": 5,
           "total_market_cap": 5266.86,
           "stocks": [
