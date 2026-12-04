@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-04 13:40:12",
+  "update_time": "2026-12-04 15:42:23",
   "chains": [
     {
       "id": "ai",
@@ -1046,8 +1046,8 @@
           "color": "#9b59b6",
           "layer": "downstream",
           "today_return": -2.75,
-          "cum_5d": -4.95,
-          "cum_20d": -9.25,
+          "cum_5d": -4.5,
+          "cum_20d": -10.48,
           "valid_count": 5,
           "total_market_cap": 1255.28,
           "stocks": [
@@ -1340,8 +1340,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": -6.72,
-          "cum_5d": 7.29,
-          "cum_20d": -0.13,
+          "cum_5d": 5.75,
+          "cum_20d": -0.19,
           "valid_count": 4,
           "total_market_cap": 624.84,
           "stocks": [
@@ -1527,8 +1527,8 @@
           "color": "#c0392b",
           "layer": "upstream",
           "today_return": -3.22,
-          "cum_5d": -5.74,
-          "cum_20d": -5.5,
+          "cum_5d": -5.83,
+          "cum_20d": -7.0,
           "valid_count": 6,
           "total_market_cap": 4443.11,
           "stocks": [
@@ -1678,8 +1678,8 @@
           "color": "#d35400",
           "layer": "upstream",
           "today_return": -4.35,
-          "cum_5d": -5.34,
-          "cum_20d": -4.3,
+          "cum_5d": -4.77,
+          "cum_20d": -4.75,
           "valid_count": 5,
           "total_market_cap": 4914.41,
           "stocks": [
@@ -1731,8 +1731,8 @@
           "color": "#e74c3c",
           "layer": "upstream",
           "today_return": -4.98,
-          "cum_5d": 0,
-          "cum_20d": 0,
+          "cum_5d": -2.21,
+          "cum_20d": -13.8,
           "valid_count": 3,
           "total_market_cap": 292.04,
           "stocks": [
@@ -1768,8 +1768,8 @@
           "color": "#e67e22",
           "layer": "upstream",
           "today_return": -6.84,
-          "cum_5d": 0,
-          "cum_20d": 0,
+          "cum_5d": 1.46,
+          "cum_20d": -4.34,
           "valid_count": 5,
           "total_market_cap": 2317.34,
           "stocks": [
