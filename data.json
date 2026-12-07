@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-07 09:29:43",
+  "update_time": "2026-12-07 20:33:10",
   "chains": [
     {
       "id": "ai",
@@ -872,10 +872,10 @@
           "color": "#3498db",
           "layer": "components",
           "today_return": -6.55,
-          "cum_5d": -17.11,
-          "cum_20d": 1.47,
+          "cum_5d": -17.09,
+          "cum_20d": 1.49,
           "valid_count": 11,
-          "total_market_cap": 11820.77,
+          "total_market_cap": 11797.62,
           "stocks": [
             {
               "code": "300570",
@@ -938,7 +938,7 @@
               "name": "中际旭创",
               "price": 409.6,
               "change_pct": -6.91,
-              "market_cap": 4546.3,
+              "market_cap": 4523.15,
               "tier": "800G光模块"
             },
             {
@@ -1638,8 +1638,8 @@
           "color": "#c0392b",
           "layer": "upstream",
           "today_return": -3.3,
-          "cum_5d": -10.03,
-          "cum_20d": -11.65,
+          "cum_5d": -10.79,
+          "cum_20d": -11.05,
           "valid_count": 6,
           "total_market_cap": 4289.26,
           "stocks": [
