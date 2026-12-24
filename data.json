@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-24 07:03:35",
+  "update_time": "2026-12-24 14:41:51",
   "chains": [
     {
       "id": "ai",
@@ -926,9 +926,9 @@
           "layer": "components",
           "today_return": 0.08,
           "cum_5d": -17.0,
-          "cum_20d": -5.08,
+          "cum_20d": -5.09,
           "valid_count": 11,
-          "total_market_cap": 10756.26,
+          "total_market_cap": 10762.6,
           "stocks": [
             {
               "code": "688498",
@@ -983,7 +983,7 @@
               "name": "剑桥科技",
               "price": 84.99,
               "change_pct": -0.23,
-              "market_cap": 234.22,
+              "market_cap": 240.56,
               "tier": "光模块"
             },
             {
@@ -1511,8 +1511,8 @@
           "color": "#e67e22",
           "layer": "upstream",
           "today_return": 2.31,
-          "cum_5d": -10.84,
-          "cum_20d": 5.73,
+          "cum_5d": -5.83,
+          "cum_20d": 11.03,
           "valid_count": 5,
           "total_market_cap": 2270.47,
           "stocks": [
@@ -1625,8 +1625,8 @@
           "color": "#e74c3c",
           "layer": "upstream",
           "today_return": 1.92,
-          "cum_5d": 0.74,
-          "cum_20d": 18.81,
+          "cum_5d": 0.56,
+          "cum_20d": 16.13,
           "valid_count": 3,
           "total_market_cap": 313.5,
           "stocks": [
@@ -1662,8 +1662,8 @@
           "color": "#8e44ad",
           "layer": "downstream",
           "today_return": 1.63,
-          "cum_5d": 1.46,
-          "cum_20d": 9.88,
+          "cum_5d": 0.93,
+          "cum_20d": 6.85,
           "valid_count": 4,
           "total_market_cap": 1427.13,
           "stocks": [
@@ -1707,8 +1707,8 @@
           "color": "#2980b9",
           "layer": "midstream",
           "today_return": 1.53,
-          "cum_5d": -6.58,
-          "cum_20d": 9.93,
+          "cum_5d": -5.79,
+          "cum_20d": 12.97,
           "valid_count": 7,
           "total_market_cap": 4584.7,
           "stocks": [
@@ -1776,8 +1776,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": 0.32,
-          "cum_5d": 0,
-          "cum_20d": 0,
+          "cum_5d": -2.5,
+          "cum_20d": 7.84,
           "valid_count": 4,
           "total_market_cap": 189.28,
           "stocks": [
