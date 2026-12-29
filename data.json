@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-29 07:56:44",
+  "update_time": "2026-12-29 15:40:01",
   "chains": [
     {
       "id": "ai",
@@ -28,7 +28,7 @@
           "cum_5d": -5.33,
           "cum_20d": -12.74,
           "valid_count": 7,
-          "total_market_cap": 1583.3,
+          "total_market_cap": 1582.93,
           "stocks": [
             {
               "code": "000066",
@@ -83,7 +83,7 @@
               "name": "麦格米特",
               "price": 58.6,
               "change_pct": 0.24,
-              "market_cap": 288.37,
+              "market_cap": 288.0,
               "tier": "英伟达链CRPS电源"
             }
           ]
@@ -1075,8 +1075,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": 0.86,
-          "cum_5d": -7.25,
-          "cum_20d": -19.32,
+          "cum_5d": -6.44,
+          "cum_20d": -17.26,
           "valid_count": 4,
           "total_market_cap": 531.49,
           "stocks": [
@@ -1120,8 +1120,8 @@
           "color": "#8e44ad",
           "layer": "downstream",
           "today_return": -0.79,
-          "cum_5d": 0,
-          "cum_20d": 0,
+          "cum_5d": -7.6,
+          "cum_20d": -11.38,
           "valid_count": 3,
           "total_market_cap": 585.32,
           "stocks": [
@@ -1157,8 +1157,8 @@
           "color": "#9b59b6",
           "layer": "downstream",
           "today_return": -1.35,
-          "cum_5d": 0,
-          "cum_20d": 0,
+          "cum_5d": -4.08,
+          "cum_20d": -16.59,
           "valid_count": 5,
           "total_market_cap": 1071.94,
           "stocks": [
@@ -1271,8 +1271,8 @@
           "color": "#3498db",
           "layer": "midstream",
           "today_return": -2.12,
-          "cum_5d": -6.06,
-          "cum_20d": -7.28,
+          "cum_5d": -5.49,
+          "cum_20d": -14.42,
           "valid_count": 5,
           "total_market_cap": 1368.49,
           "stocks": [
@@ -1723,8 +1723,8 @@
           "color": "#c0392b",
           "layer": "upstream",
           "today_return": 0.36,
-          "cum_5d": -5.14,
-          "cum_20d": -8.15,
+          "cum_5d": -6.32,
+          "cum_20d": -8.52,
           "valid_count": 6,
           "total_market_cap": 4177.74,
           "stocks": [
