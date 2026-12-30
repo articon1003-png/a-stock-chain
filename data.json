@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-30 07:39:28",
+  "update_time": "2026-12-30 14:55:10",
   "chains": [
     {
       "id": "ai",
@@ -636,7 +636,7 @@
           "cum_5d": -2.44,
           "cum_20d": -29.05,
           "valid_count": 5,
-          "total_market_cap": 4050.14,
+          "total_market_cap": 4050.2,
           "stocks": [
             {
               "code": "002916",
@@ -667,7 +667,7 @@
               "name": "广合科技",
               "price": 72.93,
               "change_pct": -2.33,
-              "market_cap": 111.83,
+              "market_cap": 111.89,
               "tier": "AI服务器PCB"
             },
             {
@@ -1458,8 +1458,8 @@
           "color": "#8e44ad",
           "layer": "downstream",
           "today_return": 0.62,
-          "cum_5d": -1.69,
-          "cum_20d": -4.39,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 4,
           "total_market_cap": 1379.34,
           "stocks": [
@@ -1593,8 +1593,8 @@
           "color": "#2980b9",
           "layer": "midstream",
           "today_return": -2.12,
-          "cum_5d": -6.75,
-          "cum_20d": -15.59,
+          "cum_5d": -6.57,
+          "cum_20d": -18.87,
           "valid_count": 7,
           "total_market_cap": 4207.63,
           "stocks": [
@@ -1723,8 +1723,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": -2.52,
-          "cum_5d": -6.08,
-          "cum_20d": -6.49,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 4,
           "total_market_cap": 177.09,
           "stocks": [
