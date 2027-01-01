@@ -1,5 +1,5 @@
 {
-  "update_time": "2027-01-01 07:54:53",
+  "update_time": "2027-01-01 15:36:52",
   "chains": [
     {
       "id": "ai",
@@ -1075,8 +1075,8 @@
           "color": "#16a085",
           "layer": "downstream",
           "today_return": 4.22,
-          "cum_5d": 3.6,
-          "cum_20d": -12.22,
+          "cum_5d": 3.67,
+          "cum_20d": -14.28,
           "valid_count": 4,
           "total_market_cap": 546.9,
           "stocks": [
@@ -1120,8 +1120,8 @@
           "color": "#8e44ad",
           "layer": "downstream",
           "today_return": 2.84,
-          "cum_5d": 1.86,
-          "cum_20d": -6.91,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 3,
           "total_market_cap": 595.33,
           "stocks": [
@@ -1157,8 +1157,8 @@
           "color": "#3498db",
           "layer": "midstream",
           "today_return": 2.51,
-          "cum_5d": -0.87,
-          "cum_20d": -7.19,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 1396.06,
           "stocks": [
@@ -1210,8 +1210,8 @@
           "color": "#9b59b6",
           "layer": "downstream",
           "today_return": 1.56,
-          "cum_5d": 2.84,
-          "cum_20d": -11.69,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 1100.8,
           "stocks": [
@@ -1377,8 +1377,8 @@
           "color": "#2980b9",
           "layer": "midstream",
           "today_return": -0.16,
-          "cum_5d": 3.52,
-          "cum_20d": 4.19,
+          "cum_5d": 3.57,
+          "cum_20d": 4.32,
           "valid_count": 6,
           "total_market_cap": 10892.95,
           "stocks": [
@@ -1458,8 +1458,8 @@
           "color": "#d35400",
           "layer": "upstream",
           "today_return": 4.51,
-          "cum_5d": 2.87,
-          "cum_20d": 0.12,
+          "cum_5d": 3.99,
+          "cum_20d": 2.3,
           "valid_count": 5,
           "total_market_cap": 4902.16,
           "stocks": [
@@ -1511,8 +1511,8 @@
           "color": "#e67e22",
           "layer": "upstream",
           "today_return": 4.2,
-          "cum_5d": 1.59,
-          "cum_20d": -4.89,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 5,
           "total_market_cap": 2169.05,
           "stocks": [
@@ -1564,8 +1564,8 @@
           "color": "#e74c3c",
           "layer": "upstream",
           "today_return": 3.4,
-          "cum_5d": -0.1,
-          "cum_20d": 5.21,
+          "cum_5d": 0,
+          "cum_20d": 0,
           "valid_count": 3,
           "total_market_cap": 305.88,
           "stocks": [
@@ -1646,8 +1646,8 @@
           "color": "#c0392b",
           "layer": "upstream",
           "today_return": 2.66,
-          "cum_5d": -1.35,
-          "cum_20d": -5.08,
+          "cum_5d": -1.85,
+          "cum_20d": -2.42,
           "valid_count": 6,
           "total_market_cap": 4193.36,
           "stocks": [
@@ -1707,8 +1707,8 @@
           "color": "#2980b9",
           "layer": "midstream",
           "today_return": 2.22,
-          "cum_5d": -1.8,
-          "cum_20d": -8.91,
+          "cum_5d": -2.56,
+          "cum_20d": -15.99,
           "valid_count": 7,
           "total_market_cap": 4300.37,
           "stocks": [
